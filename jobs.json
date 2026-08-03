@@ -1,0 +1,1333 @@
+{
+  "Software Engineer": {
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Git",
+      "SQL"
+    ],
+    "min_exp": 1,
+    "domain": "technical",
+    "avg_salary_lpa": 12
+  },
+  "Senior Software Engineer": {
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Git",
+      "SQL",
+      "Docker",
+      "Leadership"
+    ],
+    "min_exp": 4,
+    "domain": "technical",
+    "avg_salary_lpa": 22
+  },
+  "Backend Developer": {
+    "skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Docker",
+      "Git"
+    ],
+    "min_exp": 1,
+    "domain": "technical",
+    "avg_salary_lpa": 11
+  },
+  "Senior Backend Developer": {
+    "skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Docker",
+      "Kubernetes",
+      "Leadership"
+    ],
+    "min_exp": 4,
+    "domain": "technical",
+    "avg_salary_lpa": 20
+  },
+  "Frontend Developer": {
+    "skills": [
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "Git"
+    ],
+    "min_exp": 1,
+    "domain": "technical",
+    "avg_salary_lpa": 10
+  },
+  "Senior Frontend Developer": {
+    "skills": [
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "Git",
+      "Leadership"
+    ],
+    "min_exp": 4,
+    "domain": "technical",
+    "avg_salary_lpa": 18
+  },
+  "Full Stack Developer": {
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "Docker"
+    ],
+    "min_exp": 1,
+    "domain": "technical",
+    "avg_salary_lpa": 13
+  },
+  "Senior Full Stack Developer": {
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "Docker",
+      "Leadership"
+    ],
+    "min_exp": 5,
+    "domain": "technical",
+    "avg_salary_lpa": 22
+  },
+  "Mobile Developer (Android)": {
+    "skills": [
+      "Kotlin",
+      "Java",
+      "Git",
+      "SQL"
+    ],
+    "min_exp": 1,
+    "domain": "technical",
+    "avg_salary_lpa": 11
+  },
+  "Mobile Developer (iOS)": {
+    "skills": [
+      "Swift",
+      "Git",
+      "SQL"
+    ],
+    "min_exp": 1,
+    "domain": "technical",
+    "avg_salary_lpa": 11
+  },
+  "React Native Developer": {
+    "skills": [
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "Git"
+    ],
+    "min_exp": 2,
+    "domain": "technical",
+    "avg_salary_lpa": 12
+  },
+  "Flutter Developer": {
+    "skills": [
+      "Kotlin",
+      "JavaScript",
+      "Git"
+    ],
+    "min_exp": 1,
+    "domain": "technical",
+    "avg_salary_lpa": 10
+  },
+  "ML Engineer": {
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "Docker"
+    ],
+    "min_exp": 2,
+    "domain": "technical",
+    "avg_salary_lpa": 18
+  },
+  "Senior ML Engineer": {
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "Docker",
+      "Kubernetes",
+      "Spark"
+    ],
+    "min_exp": 5,
+    "domain": "technical",
+    "avg_salary_lpa": 30
+  },
+  "AI Engineer": {
+    "skills": [
+      "Python",
+      "Deep Learning",
+      "LangChain",
+      "GenAI",
+      "Cloud (AWS/GCP)"
+    ],
+    "min_exp": 2,
+    "domain": "technical",
+    "avg_salary_lpa": 22
+  },
+  "Senior AI Engineer": {
+    "skills": [
+      "Python",
+      "Deep Learning",
+      "LangChain",
+      "GenAI",
+      "Cloud (AWS/GCP)",
+      "Leadership"
+    ],
+    "min_exp": 5,
+    "domain": "technical",
+    "avg_salary_lpa": 35
+  },
+  "NLP Engineer": {
+    "skills": [
+      "Python",
+      "NLP",
+      "Deep Learning",
+      "Machine Learning"
+    ],
+    "min_exp": 2,
+    "domain": "technical",
+    "avg_salary_lpa": 20
+  },
+  "Computer Vision Engineer": {
+    "skills": [
+      "Python",
+      "Deep Learning",
+      "Machine Learning",
+      "Docker"
+    ],
+    "min_exp": 2,
+    "domain": "technical",
+    "avg_salary_lpa": 20
+  },
+  "Robotics Engineer": {
+    "skills": [
+      "Python",
+      "C++",
+      "Machine Learning",
+      "Linux"
+    ],
+    "min_exp": 2,
+    "domain": "technical",
+    "avg_salary_lpa": 18
+  },
+  "Embedded Systems Engineer": {
+    "skills": [
+      "C++",
+      "Linux",
+      "Networking"
+    ],
+    "min_exp": 2,
+    "domain": "technical",
+    "avg_salary_lpa": 14
+  },
+  "DevOps Engineer": {
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "Cloud (AWS/GCP)",
+      "Git",
+      "Terraform",
+      "Linux"
+    ],
+    "min_exp": 2,
+    "domain": "devops",
+    "avg_salary_lpa": 16
+  },
+  "Senior DevOps Engineer": {
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "Cloud (AWS/GCP)",
+      "Terraform",
+      "Linux",
+      "Leadership"
+    ],
+    "min_exp": 5,
+    "domain": "devops",
+    "avg_salary_lpa": 26
+  },
+  "Site Reliability Engineer": {
+    "skills": [
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "Python",
+      "Cloud (AWS/GCP)"
+    ],
+    "min_exp": 3,
+    "domain": "devops",
+    "avg_salary_lpa": 20
+  },
+  "Platform Engineer": {
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Cloud (AWS/GCP)",
+      "Python"
+    ],
+    "min_exp": 3,
+    "domain": "devops",
+    "avg_salary_lpa": 18
+  },
+  "Cloud Architect": {
+    "skills": [
+      "Cloud (AWS/GCP)",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Networking"
+    ],
+    "min_exp": 6,
+    "domain": "devops",
+    "avg_salary_lpa": 32
+  },
+  "Cloud Engineer": {
+    "skills": [
+      "Cloud (AWS/GCP)",
+      "Docker",
+      "Terraform",
+      "Linux"
+    ],
+    "min_exp": 2,
+    "domain": "devops",
+    "avg_salary_lpa": 15
+  },
+  "Infrastructure Engineer": {
+    "skills": [
+      "Linux",
+      "Networking",
+      "Docker",
+      "Terraform",
+      "Cloud (AWS/GCP)"
+    ],
+    "min_exp": 2,
+    "domain": "devops",
+    "avg_salary_lpa": 14
+  },
+  "Data Analyst": {
+    "skills": [
+      "SQL",
+      "Data Analysis",
+      "Statistics",
+      "Python"
+    ],
+    "min_exp": 1,
+    "domain": "data",
+    "avg_salary_lpa": 8
+  },
+  "Senior Data Analyst": {
+    "skills": [
+      "SQL",
+      "Data Analysis",
+      "Statistics",
+      "Python",
+      "Communication"
+    ],
+    "min_exp": 3,
+    "domain": "data",
+    "avg_salary_lpa": 14
+  },
+  "Data Scientist": {
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL",
+      "Data Analysis"
+    ],
+    "min_exp": 2,
+    "domain": "data",
+    "avg_salary_lpa": 16
+  },
+  "Senior Data Scientist": {
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL",
+      "Deep Learning",
+      "Leadership"
+    ],
+    "min_exp": 5,
+    "domain": "data",
+    "avg_salary_lpa": 28
+  },
+  "Data Engineer": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Kafka",
+      "Cloud (AWS/GCP)"
+    ],
+    "min_exp": 2,
+    "domain": "data",
+    "avg_salary_lpa": 14
+  },
+  "Senior Data Engineer": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Kafka",
+      "Cloud (AWS/GCP)",
+      "Leadership"
+    ],
+    "min_exp": 5,
+    "domain": "data",
+    "avg_salary_lpa": 24
+  },
+  "Analytics Engineer": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Data Analysis",
+      "Statistics"
+    ],
+    "min_exp": 2,
+    "domain": "data",
+    "avg_salary_lpa": 13
+  },
+  "Business Intelligence Analyst": {
+    "skills": [
+      "SQL",
+      "Data Analysis",
+      "Communication",
+      "Statistics"
+    ],
+    "min_exp": 1,
+    "domain": "data",
+    "avg_salary_lpa": 9
+  },
+  "Business Analyst": {
+    "skills": [
+      "SQL",
+      "Data Analysis",
+      "Communication",
+      "Agile/Scrum"
+    ],
+    "min_exp": 1,
+    "domain": "data",
+    "avg_salary_lpa": 8
+  },
+  "ML Researcher": {
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "Statistics"
+    ],
+    "min_exp": 3,
+    "domain": "data",
+    "avg_salary_lpa": 22
+  },
+  "Data Strategist": {
+    "skills": [
+      "Data Analysis",
+      "Product Strategy",
+      "Communication",
+      "SQL",
+      "Statistics"
+    ],
+    "min_exp": 5,
+    "domain": "data",
+    "avg_salary_lpa": 20
+  },
+  "Quantitative Researcher": {
+    "skills": [
+      "Python",
+      "Statistics",
+      "Finance",
+      "Machine Learning"
+    ],
+    "min_exp": 3,
+    "domain": "data",
+    "avg_salary_lpa": 28
+  },
+  "Decision Scientist": {
+    "skills": [
+      "Python",
+      "Statistics",
+      "Data Analysis",
+      "A/B Testing",
+      "SQL"
+    ],
+    "min_exp": 3,
+    "domain": "data",
+    "avg_salary_lpa": 18
+  },
+  "UI/UX Designer": {
+    "skills": [
+      "Figma/Design",
+      "Communication",
+      "UX Research"
+    ],
+    "min_exp": 1,
+    "domain": "design",
+    "avg_salary_lpa": 9
+  },
+  "Senior UI/UX Designer": {
+    "skills": [
+      "Figma/Design",
+      "Communication",
+      "UX Research",
+      "Leadership"
+    ],
+    "min_exp": 4,
+    "domain": "design",
+    "avg_salary_lpa": 16
+  },
+  "Product Designer": {
+    "skills": [
+      "Figma/Design",
+      "Communication",
+      "Agile/Scrum",
+      "UX Research"
+    ],
+    "min_exp": 2,
+    "domain": "design",
+    "avg_salary_lpa": 12
+  },
+  "Senior Product Designer": {
+    "skills": [
+      "Figma/Design",
+      "Communication",
+      "Agile/Scrum",
+      "UX Research",
+      "Leadership"
+    ],
+    "min_exp": 5,
+    "domain": "design",
+    "avg_salary_lpa": 20
+  },
+  "UX Researcher": {
+    "skills": [
+      "UX Research",
+      "Communication",
+      "Statistics",
+      "Data Analysis"
+    ],
+    "min_exp": 1,
+    "domain": "design",
+    "avg_salary_lpa": 10
+  },
+  "Interaction Designer": {
+    "skills": [
+      "Figma/Design",
+      "Communication",
+      "UX Research"
+    ],
+    "min_exp": 2,
+    "domain": "design",
+    "avg_salary_lpa": 11
+  },
+  "Visual Designer": {
+    "skills": [
+      "Figma/Design",
+      "Communication"
+    ],
+    "min_exp": 1,
+    "domain": "design",
+    "avg_salary_lpa": 8
+  },
+  "Design Lead": {
+    "skills": [
+      "Figma/Design",
+      "Communication",
+      "UX Research",
+      "Leadership",
+      "Management"
+    ],
+    "min_exp": 6,
+    "domain": "design",
+    "avg_salary_lpa": 24
+  },
+  "Motion Designer": {
+    "skills": [
+      "Figma/Design",
+      "Communication"
+    ],
+    "min_exp": 1,
+    "domain": "design",
+    "avg_salary_lpa": 8
+  },
+  "Product Manager": {
+    "skills": [
+      "Communication",
+      "Management",
+      "Agile/Scrum",
+      "Product Strategy",
+      "Data Analysis"
+    ],
+    "min_exp": 3,
+    "domain": "management",
+    "avg_salary_lpa": 18
+  },
+  "Senior Product Manager": {
+    "skills": [
+      "Communication",
+      "Management",
+      "Agile/Scrum",
+      "Product Strategy",
+      "Leadership"
+    ],
+    "min_exp": 6,
+    "domain": "management",
+    "avg_salary_lpa": 28
+  },
+  "AI Product Manager": {
+    "skills": [
+      "Product Strategy",
+      "GenAI",
+      "Communication",
+      "Agile/Scrum",
+      "Data Analysis"
+    ],
+    "min_exp": 3,
+    "domain": "management",
+    "avg_salary_lpa": 22
+  },
+  "Technical Product Manager": {
+    "skills": [
+      "Communication",
+      "Management",
+      "Agile/Scrum",
+      "Product Strategy",
+      "Python",
+      "SQL"
+    ],
+    "min_exp": 4,
+    "domain": "management",
+    "avg_salary_lpa": 22
+  },
+  "Scrum Master": {
+    "skills": [
+      "Agile/Scrum",
+      "Communication",
+      "Management"
+    ],
+    "min_exp": 2,
+    "domain": "management",
+    "avg_salary_lpa": 12
+  },
+  "Agile Coach": {
+    "skills": [
+      "Agile/Scrum",
+      "Communication",
+      "Management",
+      "Leadership"
+    ],
+    "min_exp": 5,
+    "domain": "management",
+    "avg_salary_lpa": 18
+  },
+  "Tech Lead": {
+    "skills": [
+      "Python",
+      "Leadership",
+      "Management",
+      "Agile/Scrum"
+    ],
+    "min_exp": 4,
+    "domain": "management",
+    "avg_salary_lpa": 22
+  },
+  "Engineering Manager": {
+    "skills": [
+      "Leadership",
+      "Management",
+      "Agile/Scrum",
+      "Communication"
+    ],
+    "min_exp": 6,
+    "domain": "management",
+    "avg_salary_lpa": 30
+  },
+  "Director of Engineering": {
+    "skills": [
+      "Leadership",
+      "Management",
+      "Agile/Scrum",
+      "Product Strategy"
+    ],
+    "min_exp": 8,
+    "domain": "management",
+    "avg_salary_lpa": 42
+  },
+  "VP Engineering": {
+    "skills": [
+      "Leadership",
+      "Management",
+      "Cloud (AWS/GCP)",
+      "Product Strategy",
+      "Agile/Scrum"
+    ],
+    "min_exp": 10,
+    "domain": "management",
+    "avg_salary_lpa": 60
+  },
+  "VP Product": {
+    "skills": [
+      "Product Strategy",
+      "Communication",
+      "Management",
+      "Leadership",
+      "Data Analysis"
+    ],
+    "min_exp": 8,
+    "domain": "management",
+    "avg_salary_lpa": 55
+  },
+  "CTO": {
+    "skills": [
+      "Leadership",
+      "Management",
+      "Cloud (AWS/GCP)",
+      "Product Strategy",
+      "Communication"
+    ],
+    "min_exp": 12,
+    "domain": "management",
+    "avg_salary_lpa": 80
+  },
+  "CPO": {
+    "skills": [
+      "Product Strategy",
+      "Leadership",
+      "Management",
+      "Communication",
+      "Data Analysis"
+    ],
+    "min_exp": 12,
+    "domain": "management",
+    "avg_salary_lpa": 75
+  },
+  "CEO": {
+    "skills": [
+      "Leadership",
+      "Management",
+      "Product Strategy",
+      "Communication",
+      "Finance"
+    ],
+    "min_exp": 15,
+    "domain": "management",
+    "avg_salary_lpa": 100
+  },
+  "Cybersecurity Analyst": {
+    "skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Python"
+    ],
+    "min_exp": 1,
+    "domain": "security",
+    "avg_salary_lpa": 10
+  },
+  "Senior Cybersecurity Analyst": {
+    "skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Python",
+      "Leadership"
+    ],
+    "min_exp": 4,
+    "domain": "security",
+    "avg_salary_lpa": 18
+  },
+  "Penetration Tester": {
+    "skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Python"
+    ],
+    "min_exp": 2,
+    "domain": "security",
+    "avg_salary_lpa": 14
+  },
+  "Security Engineer": {
+    "skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Python",
+      "Docker"
+    ],
+    "min_exp": 3,
+    "domain": "security",
+    "avg_salary_lpa": 18
+  },
+  "SOC Analyst": {
+    "skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux"
+    ],
+    "min_exp": 1,
+    "domain": "security",
+    "avg_salary_lpa": 8
+  },
+  "Cloud Security Engineer": {
+    "skills": [
+      "Cybersecurity",
+      "Cloud (AWS/GCP)",
+      "Networking",
+      "Docker",
+      "Python"
+    ],
+    "min_exp": 3,
+    "domain": "security",
+    "avg_salary_lpa": 22
+  },
+  "Security Architect": {
+    "skills": [
+      "Cybersecurity",
+      "Networking",
+      "Cloud (AWS/GCP)",
+      "Leadership",
+      "Python"
+    ],
+    "min_exp": 7,
+    "domain": "security",
+    "avg_salary_lpa": 35
+  },
+  "CISO": {
+    "skills": [
+      "Cybersecurity",
+      "Leadership",
+      "Management",
+      "Networking",
+      "Communication"
+    ],
+    "min_exp": 12,
+    "domain": "security",
+    "avg_salary_lpa": 70
+  },
+  "Blockchain Developer": {
+    "skills": [
+      "Blockchain",
+      "Python",
+      "JavaScript",
+      "Solidity"
+    ],
+    "min_exp": 2,
+    "domain": "technical",
+    "avg_salary_lpa": 18
+  },
+  "Smart Contract Developer": {
+    "skills": [
+      "Blockchain",
+      "Python",
+      "JavaScript"
+    ],
+    "min_exp": 2,
+    "domain": "technical",
+    "avg_salary_lpa": 16
+  },
+  "Web3 Developer": {
+    "skills": [
+      "Blockchain",
+      "JavaScript",
+      "Python"
+    ],
+    "min_exp": 2,
+    "domain": "technical",
+    "avg_salary_lpa": 18
+  },
+  "Financial Analyst": {
+    "skills": [
+      "Finance",
+      "SQL",
+      "Statistics",
+      "Data Analysis",
+      "Python"
+    ],
+    "min_exp": 1,
+    "domain": "finance",
+    "avg_salary_lpa": 8
+  },
+  "Senior Financial Analyst": {
+    "skills": [
+      "Finance",
+      "SQL",
+      "Statistics",
+      "Data Analysis",
+      "Python",
+      "Leadership"
+    ],
+    "min_exp": 4,
+    "domain": "finance",
+    "avg_salary_lpa": 14
+  },
+  "Quantitative Analyst": {
+    "skills": [
+      "Finance",
+      "Python",
+      "Statistics",
+      "Machine Learning"
+    ],
+    "min_exp": 3,
+    "domain": "finance",
+    "avg_salary_lpa": 25
+  },
+  "Risk Analyst": {
+    "skills": [
+      "Finance",
+      "SQL",
+      "Statistics",
+      "Data Analysis"
+    ],
+    "min_exp": 2,
+    "domain": "finance",
+    "avg_salary_lpa": 10
+  },
+  "Investment Analyst": {
+    "skills": [
+      "Finance",
+      "Statistics",
+      "Data Analysis",
+      "Communication"
+    ],
+    "min_exp": 1,
+    "domain": "finance",
+    "avg_salary_lpa": 9
+  },
+  "Algorithmic Trader": {
+    "skills": [
+      "Finance",
+      "Python",
+      "Machine Learning",
+      "Statistics"
+    ],
+    "min_exp": 3,
+    "domain": "finance",
+    "avg_salary_lpa": 30
+  },
+  "CFO": {
+    "skills": [
+      "Finance",
+      "Leadership",
+      "Management",
+      "Communication",
+      "Statistics"
+    ],
+    "min_exp": 12,
+    "domain": "finance",
+    "avg_salary_lpa": 70
+  },
+  "Health Data Analyst": {
+    "skills": [
+      "Healthcare",
+      "Python",
+      "Statistics",
+      "Data Analysis",
+      "SQL"
+    ],
+    "min_exp": 2,
+    "domain": "healthcare",
+    "avg_salary_lpa": 10
+  },
+  "Clinical Data Scientist": {
+    "skills": [
+      "Healthcare",
+      "Python",
+      "Machine Learning",
+      "Statistics"
+    ],
+    "min_exp": 3,
+    "domain": "healthcare",
+    "avg_salary_lpa": 16
+  },
+  "Biomedical Engineer": {
+    "skills": [
+      "Healthcare",
+      "Python",
+      "Statistics",
+      "Machine Learning"
+    ],
+    "min_exp": 2,
+    "domain": "healthcare",
+    "avg_salary_lpa": 12
+  },
+  "Health Informatics Specialist": {
+    "skills": [
+      "Healthcare",
+      "SQL",
+      "Data Analysis",
+      "Communication"
+    ],
+    "min_exp": 2,
+    "domain": "healthcare",
+    "avg_salary_lpa": 10
+  },
+  "Clinical AI Researcher": {
+    "skills": [
+      "Healthcare",
+      "Python",
+      "Deep Learning",
+      "NLP",
+      "Statistics"
+    ],
+    "min_exp": 4,
+    "domain": "healthcare",
+    "avg_salary_lpa": 22
+  },
+  "Digital Health Product Manager": {
+    "skills": [
+      "Healthcare",
+      "Product Strategy",
+      "Communication",
+      "Agile/Scrum"
+    ],
+    "min_exp": 4,
+    "domain": "healthcare",
+    "avg_salary_lpa": 20
+  },
+  "Legal Analyst": {
+    "skills": [
+      "Legal",
+      "Communication",
+      "Data Analysis"
+    ],
+    "min_exp": 2,
+    "domain": "legal",
+    "avg_salary_lpa": 9
+  },
+  "Legal Tech Specialist": {
+    "skills": [
+      "Legal",
+      "Python",
+      "Communication",
+      "Data Analysis"
+    ],
+    "min_exp": 3,
+    "domain": "legal",
+    "avg_salary_lpa": 14
+  },
+  "Compliance Analyst": {
+    "skills": [
+      "Legal",
+      "Communication",
+      "Data Analysis",
+      "SQL"
+    ],
+    "min_exp": 2,
+    "domain": "legal",
+    "avg_salary_lpa": 10
+  },
+  "Legal Operations Manager": {
+    "skills": [
+      "Legal",
+      "Management",
+      "Communication",
+      "Leadership"
+    ],
+    "min_exp": 6,
+    "domain": "legal",
+    "avg_salary_lpa": 20
+  },
+  "General Counsel": {
+    "skills": [
+      "Legal",
+      "Leadership",
+      "Management",
+      "Communication"
+    ],
+    "min_exp": 12,
+    "domain": "legal",
+    "avg_salary_lpa": 55
+  },
+  "EdTech Specialist": {
+    "skills": [
+      "Education",
+      "Communication",
+      "Data Analysis"
+    ],
+    "min_exp": 2,
+    "domain": "education",
+    "avg_salary_lpa": 8
+  },
+  "Instructional Designer": {
+    "skills": [
+      "Education",
+      "Communication",
+      "Figma/Design"
+    ],
+    "min_exp": 2,
+    "domain": "education",
+    "avg_salary_lpa": 8
+  },
+  "Learning & Development Manager": {
+    "skills": [
+      "Education",
+      "Communication",
+      "Leadership",
+      "Management"
+    ],
+    "min_exp": 5,
+    "domain": "education",
+    "avg_salary_lpa": 14
+  },
+  "EdTech Product Manager": {
+    "skills": [
+      "Education",
+      "Product Strategy",
+      "Communication",
+      "Agile/Scrum",
+      "Data Analysis"
+    ],
+    "min_exp": 4,
+    "domain": "education",
+    "avg_salary_lpa": 18
+  },
+  "Growth Marketer": {
+    "skills": [
+      "Data Analysis",
+      "Communication",
+      "A/B Testing",
+      "SQL"
+    ],
+    "min_exp": 1,
+    "domain": "marketing",
+    "avg_salary_lpa": 8
+  },
+  "Marketing Analyst": {
+    "skills": [
+      "SQL",
+      "Data Analysis",
+      "A/B Testing",
+      "Statistics"
+    ],
+    "min_exp": 1,
+    "domain": "marketing",
+    "avg_salary_lpa": 7
+  },
+  "Performance Marketer": {
+    "skills": [
+      "Data Analysis",
+      "A/B Testing",
+      "Communication",
+      "Statistics"
+    ],
+    "min_exp": 2,
+    "domain": "marketing",
+    "avg_salary_lpa": 10
+  },
+  "SEO Specialist": {
+    "skills": [
+      "Communication",
+      "Data Analysis",
+      "A/B Testing"
+    ],
+    "min_exp": 1,
+    "domain": "marketing",
+    "avg_salary_lpa": 7
+  },
+  "Content Strategist": {
+    "skills": [
+      "Communication",
+      "Data Analysis",
+      "A/B Testing"
+    ],
+    "min_exp": 2,
+    "domain": "marketing",
+    "avg_salary_lpa": 9
+  },
+  "CMO": {
+    "skills": [
+      "Leadership",
+      "Management",
+      "Communication",
+      "Data Analysis",
+      "Product Strategy"
+    ],
+    "min_exp": 12,
+    "domain": "marketing",
+    "avg_salary_lpa": 65
+  },
+  "Data Privacy Officer": {
+    "skills": [
+      "Legal",
+      "Cybersecurity",
+      "Communication",
+      "Data Analysis"
+    ],
+    "min_exp": 5,
+    "domain": "security",
+    "avg_salary_lpa": 22
+  },
+  "AI Ethics Researcher": {
+    "skills": [
+      "GenAI",
+      "Python",
+      "Communication",
+      "Statistics",
+      "Machine Learning"
+    ],
+    "min_exp": 3,
+    "domain": "data",
+    "avg_salary_lpa": 18
+  },
+  "MLOps Engineer": {
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Docker",
+      "Kubernetes",
+      "Cloud (AWS/GCP)",
+      "Terraform"
+    ],
+    "min_exp": 3,
+    "domain": "devops",
+    "avg_salary_lpa": 22
+  },
+  "Prompt Engineer": {
+    "skills": [
+      "GenAI",
+      "LangChain",
+      "Python",
+      "Communication"
+    ],
+    "min_exp": 1,
+    "domain": "technical",
+    "avg_salary_lpa": 14
+  },
+  "AI Safety Researcher": {
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "Statistics",
+      "Communication"
+    ],
+    "min_exp": 4,
+    "domain": "data",
+    "avg_salary_lpa": 25
+  },
+  "Blockchain Architect": {
+    "skills": [
+      "Blockchain",
+      "Python",
+      "JavaScript",
+      "Cloud (AWS/GCP)",
+      "Leadership"
+    ],
+    "min_exp": 6,
+    "domain": "technical",
+    "avg_salary_lpa": 30
+  },
+  "Game Developer": {
+    "skills": [
+      "C++",
+      "Python",
+      "JavaScript",
+      "Git"
+    ],
+    "min_exp": 1,
+    "domain": "technical",
+    "avg_salary_lpa": 10
+  },
+  "AR/VR Developer": {
+    "skills": [
+      "C++",
+      "Python",
+      "JavaScript",
+      "Git"
+    ],
+    "min_exp": 2,
+    "domain": "technical",
+    "avg_salary_lpa": 16
+  },
+  "Database Administrator": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Linux",
+      "MongoDB",
+      "PostgreSQL"
+    ],
+    "min_exp": 2,
+    "domain": "data",
+    "avg_salary_lpa": 11
+  },
+  "Solutions Architect": {
+    "skills": [
+      "Cloud (AWS/GCP)",
+      "Docker",
+      "Networking",
+      "Python",
+      "Communication",
+      "Leadership"
+    ],
+    "min_exp": 7,
+    "domain": "devops",
+    "avg_salary_lpa": 38
+  },
+  "HR Tech Specialist": {
+    "skills": [
+      "Data Analysis",
+      "Communication",
+      "SQL",
+      "Python"
+    ],
+    "min_exp": 2,
+    "domain": "management",
+    "avg_salary_lpa": 9
+  },
+  "People Analytics Manager": {
+    "skills": [
+      "Data Analysis",
+      "Statistics",
+      "SQL",
+      "Communication",
+      "Leadership"
+    ],
+    "min_exp": 5,
+    "domain": "management",
+    "avg_salary_lpa": 18
+  },
+  "Junior Developer": {
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Git"
+    ],
+    "min_exp": 0,
+    "domain": "technical",
+    "avg_salary_lpa": 5
+  },
+  "Jr. Data Engineer": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Git"
+    ],
+    "min_exp": 0,
+    "domain": "data",
+    "avg_salary_lpa": 5
+  },
+  "Jr. Designer": {
+    "skills": [
+      "Figma/Design",
+      "Communication"
+    ],
+    "min_exp": 0,
+    "domain": "design",
+    "avg_salary_lpa": 4
+  }
+}

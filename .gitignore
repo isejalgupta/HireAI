@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.pyc
+*.keras
+*.h5
+.env
+venv/
+.venv/
+
+static/uploads/*
+!static/uploads/.gitkeep
